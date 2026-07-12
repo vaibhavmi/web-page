@@ -436,24 +436,17 @@ export default function Home() {
             collaborations. Feel free to reach out!
           </p>
 
-          <div className="grid md:grid-cols-2 gap-6 mb-12">
-            <a
-              href={`mailto:${personalInfo.email}`}
-              className="card group hover:scale-105 transition-transform"
-            >
-              <EnvelopeSimple size={32} className="text-cyan-400 mx-auto mb-3" weight="fill" />
-              <p className="text-gray-400 text-sm mb-1">Email</p>
-              <p className="text-white font-mono">{personalInfo.email}</p>
-            </a>
-
-            <a
-              href={`tel:${personalInfo.phone}`}
-              className="card group hover:scale-105 transition-transform"
-            >
-              <div className="text-cyan-400 mx-auto mb-3 text-3xl">📱</div>
-              <p className="text-gray-400 text-sm mb-1">Phone</p>
-              <p className="text-white font-mono">{personalInfo.phone}</p>
-            </a>
+          <div className="max-w-sm mx-auto mb-12">
+            <div className="card text-center">
+              <EnvelopeSimple size={40} className="text-cyan-400 mx-auto mb-4" weight="fill" />
+              <p className="text-gray-400 text-sm mb-2">Email</p>
+              <a
+                href={`mailto:${personalInfo.email}`}
+                className="text-white font-mono hover:text-cyan-400 transition-colors"
+              >
+                {personalInfo.email}
+              </a>
+            </div>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

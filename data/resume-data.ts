@@ -3,7 +3,6 @@ export const personalInfo = {
   name: 'Vaibhav Mittal',
   title: 'Full Stack Developer',
   email: 'vaibhavmittalaln@gmail.com',
-  phone: '+91-9729066190',
   linkedin: 'vaibhav-mittal-iitk7627',
   github: 'vaibhavmi',
   location: 'India',

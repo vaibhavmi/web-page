@@ -1,7 +1,7 @@
 'use client';
 
 import { personalInfo } from '@/data/resume-data';
-import { GithubLogo, LinkedinLogo, EnvelopeSimple, Phone } from '@phosphor-icons/react';
+import { GithubLogo, LinkedinLogo, EnvelopeSimple } from '@phosphor-icons/react';
 
 export default function Footer() {
   return (
@@ -44,13 +44,6 @@ export default function Footer() {
               aria-label="Email"
             >
               <EnvelopeSimple size={20} weight="fill" />
-            </a>
-            <a
-              href={`tel:${personalInfo.phone}`}
-              className="w-10 h-10 rounded-lg bg-gray-800 hover:bg-cyan-400/10 border border-gray-700 hover:border-cyan-400 flex items-center justify-center text-gray-400 hover:text-cyan-400 transition-all"
-              aria-label="Phone"
-            >
-              <Phone size={20} weight="fill" />
             </a>
           </div>
         </div>
